@@ -1,4 +1,4 @@
-kufast.wiki/create/kufast_create_deploy-secret## kufast create deploy-secret
+kufast.wiki/create/kufast_create_deploy-secret.md## kufast create deploy-secret
 
 Creates a deploy-secret in the specified target.
 

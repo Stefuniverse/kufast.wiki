@@ -1,4 +1,4 @@
-kufast.wiki/create/kufast_create_secret## kufast create secret
+kufast.wiki/create/kufast_create_secret.md## kufast create secret
 
 Create a new environment secret in this namespace
 

@@ -1,4 +1,4 @@
-kufast.wiki/create/kufast_create_tenant## kufast create tenant
+kufast.wiki/create/kufast_create_tenant.md## kufast create tenant
 
 Creates one or more new tenants
 

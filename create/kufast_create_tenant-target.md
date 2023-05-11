@@ -1,4 +1,4 @@
-kufast.wiki/create/kufast_create_tenant-target## kufast create tenant-target
+kufast.wiki/create/kufast_create_tenant-target.md## kufast create tenant-target
 
 Creates one or more new tenant-targets
 

@@ -1,4 +1,4 @@
-kufast.wiki/create/kufast_create_pod## kufast create pod
+kufast.wiki/create/kufast_create_pod.md## kufast create pod
 
 Create a new pod within a tenant-target
 

@@ -1,4 +1,4 @@
-kufast.wiki/create/kufast_create_target-group## kufast create target-group
+kufast.wiki/create/kufast_create_target-group.md## kufast create target-group
 
 Create a target-group within the cluster
 

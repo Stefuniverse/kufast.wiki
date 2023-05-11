@@ -1,4 +1,4 @@
-kufast.wiki/create/kufast_create## kufast create
+kufast.wiki/create/kufast_create.md## kufast create
 
 Create new objects
 
