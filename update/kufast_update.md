@@ -21,7 +21,7 @@ Use these features to update tenants and more.
 
 ### SEE ALSO
 
-* [kufast](kufast)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
+* [kufast](home)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
 * [kufast update target-group](kufast_update_target-group)	 - Update the nodes on an existing target group.
 * [kufast update tenant-default](kufast_update_tenant-default)	 - Set a new default tenant-target for a tenant.
 * [kufast update tenant-target](kufast_update_tenant-target)	 - Update memory, CPU and storage capabilities of a tenant target.

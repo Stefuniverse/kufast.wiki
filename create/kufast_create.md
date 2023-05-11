@@ -22,7 +22,7 @@ Use these features to create tenants, pods and more.
 
 ### SEE ALSO
 
-* [kufast](kufast)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
+* [kufast](home)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
 * [kufast create deploy-secret](kufast_create_deploy-secret)	 - Creates a deploy-secret in the specified target.
 * [kufast create pod](kufast_create_pod)	 - Create a new pod within a tenant-target
 * [kufast create secret](kufast_create_secret)	 - Create a new environment secret in this namespace

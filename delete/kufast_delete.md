@@ -21,7 +21,7 @@ Use these features to delete tenants, pods and more.
 
 ### SEE ALSO
 
-* [kufast](kufast)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
+* [kufast](home)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
 * [kufast delete pod](kufast_delete_pod)	 - Delete the selected pod.
 * [kufast delete secret](kufast_delete_secret)	 - Deletes a secret from a tenant-target.
 * [kufast delete target-group](kufast_delete_target-group)	 - Deletes a target-group from the cluster.

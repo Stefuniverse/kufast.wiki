@@ -21,7 +21,7 @@ Use these features to get tenants, pods and more.
 
 ### SEE ALSO
 
-* [kufast](kufast)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
+* [kufast](home)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
 * [kufast get deploy-secret](kufast_get_deploy-secret)	 - Gain information about a deploy-secret.
 * [kufast get logs](kufast_get_logs)	 - Get the logs of a pod
 * [kufast get pod](kufast_get_pod)	 - Gain information about a deployed pod.

@@ -21,7 +21,7 @@ Use these features to list tenants, pods and more.
 
 ### SEE ALSO
 
-* [kufast](kufast)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
+* [kufast](home)	 - A small tool for creating multi-tenant environments in Kubernetes and deploy standard Docker containers to it
 * [kufast list pods](kufast_list_pods)	 - List all pods in a tenant-target
 * [kufast list secrets](kufast_list_secrets)	 - List all secrets in a tenant-target
 * [kufast list targets](kufast_list_targets)	 - List possible targets for the current tenant.
