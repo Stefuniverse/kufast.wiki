@@ -15,8 +15,8 @@ kufast get pod <pod> [flags]
 
 ```
   -h, --help            help for pod
-      --target string   The name of the node to deploy the pod
-      --tenant string   The name of the tenant to deploy the pod to
+      --target string   The target for this operation. Defaults to the target encoded in the .kubeconfig file.
+      --tenant string   The tenant for this operation. Defaults to the tenant encoded in the .kubeconfig file.
 ```
 
 ### Options inherited from parent commands

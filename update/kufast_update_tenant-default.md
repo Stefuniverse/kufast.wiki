@@ -14,7 +14,7 @@ kufast update tenant-default <newDefault> [flags]
 
 ```
   -h, --help            help for tenant-default
-      --tenant string   The name of the tenant to deploy the pod to
+      --tenant string   The tenant for this operation. Defaults to the tenant encoded in the .kubeconfig file.
 ```
 
 ### Options inherited from parent commands

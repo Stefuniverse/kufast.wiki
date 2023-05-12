@@ -13,10 +13,11 @@ kufast update tenant-target <tenant target> [flags]
 ### Options
 
 ```
-      --cpu string      Limit the CPU usage for this namespace (default "2")
-  -h, --help            help for tenant-target
-      --memory string   Limit the RAM usage for this namespace (default "4Gi")
-  -t, --tenant string   The tenant owning this namespace. Matching tenants will be connected.
+      --cpu string       Limit the CPU usage for this namespace (default "2")
+  -h, --help             help for tenant-target
+      --memory string    Limit the RAM usage for this namespace (default "4Gi")
+      --storage string   Limit the storage usage for this namespace (default "2")
+  -t, --tenant string    The tenant for this operation. Defaults to the tenant encoded in the .kubeconfig file.
 ```
 
 ### Options inherited from parent commands
